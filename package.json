@@ -1,0 +1,21 @@
+{
+  "name": "agent-task-api",
+  "version": "1.0.0",
+  "description": "A portfolio-ready Express task API with agent-readable endpoints.",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "health": "node -e \"fetch('http://localhost:4000/api/health').then(r=>r.json()).then(console.log)\""
+  },
+  "keywords": ["task", "api", "agent", "express", "portfolio", "mcp-ready"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
